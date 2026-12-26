@@ -1,0 +1,35 @@
+<?php
+return [
+    'categories' => [
+        'salon' => ['label' => 'Salon / Beauty', 'cpl_min' => 40, 'cpl_max' => 90, 'interests' => ['Beauty parlour', 'Hair care', 'Bridal makeup', 'Skin care'], 'questions' => ['Which service do you want?', 'When do you want to visit?']],
+        'coaching' => ['label' => 'Coaching / Classes', 'cpl_min' => 80, 'cpl_max' => 180, 'interests' => ['Competitive exams', 'Spoken English', 'Computer course', 'School tuition'], 'questions' => ['Which class / course?', 'When can you start?']],
+        'real_estate' => ['label' => 'Real Estate', 'cpl_min' => 200, 'cpl_max' => 500, 'interests' => ['Home buying', 'Property investment', 'Home loan'], 'questions' => ['What is your budget?', 'When do you want to buy?']],
+        'clinic' => ['label' => 'Clinic / Doctor', 'cpl_min' => 100, 'cpl_max' => 250, 'interests' => ['Health checkup', 'Dental care', 'Ayurveda'], 'questions' => ['What is your health problem?', 'Preferred appointment time?']],
+        'shop' => ['label' => 'Shop / Store', 'cpl_min' => 50, 'cpl_max' => 120, 'interests' => ['Shopping offers', 'Fashion', 'Electronics'], 'questions' => ['What do you want to buy?']],
+        'restaurant' => ['label' => 'Restaurant / Cafe', 'cpl_min' => 40, 'cpl_max' => 100, 'interests' => ['Food offers', 'Family dining', 'Birthday party'], 'questions' => ['How many people?', 'When do you want to book?']],
+        'gym' => ['label' => 'Gym / Fitness', 'cpl_min' => 60, 'cpl_max' => 140, 'interests' => ['Weight loss', 'Yoga', 'Body building'], 'questions' => ['Your goal: weight loss or muscle?', 'Morning or evening batch?']],
+        'other' => ['label' => 'Other Business', 'cpl_min' => 70, 'cpl_max' => 160, 'interests' => ['Local offers'], 'questions' => ['What do you need?']],
+    ],
+    'meta' => [
+        'app_id' => env('META_APP_ID'), 'app_secret' => env('META_APP_SECRET'),
+        'graph_version' => env('META_GRAPH_VERSION', 'v21.0'),
+        'webhook_verify_token' => env('META_WEBHOOK_VERIFY_TOKEN', 'adleadflow-verify'),
+        'agency_ad_account_id' => env('META_AGENCY_AD_ACCOUNT_ID'),
+        'simulator' => env('META_SIMULATOR', true),
+        'oauth_redirect' => env('META_OAUTH_REDIRECT'),
+        'scopes' => ['ads_management','leads_retrieval','pages_manage_ads','pages_read_engagement','business_management','instagram_basic'],
+    ],
+    'whatsapp' => [
+        'phone_number_id' => env('WHATSAPP_PHONE_NUMBER_ID'),
+        'access_token' => env('WHATSAPP_ACCESS_TOKEN'),
+        'waba_id' => env('WHATSAPP_WABA_ID'),
+        'template_name' => env('WHATSAPP_TEMPLATE_NAME', 'new_lead_alert'),
+        'template_language' => env('WHATSAPP_TEMPLATE_LANGUAGE', 'en'),
+        'webhook_verify_token' => env('WHATSAPP_WEBHOOK_VERIFY_TOKEN', 'adleadflow-wa-verify'),
+    ],
+    'razorpay' => ['key' => env('RAZORPAY_KEY'), 'secret' => env('RAZORPAY_SECRET'), 'webhook_secret' => env('RAZORPAY_WEBHOOK_SECRET')],
+    'min_daily_budget' => 100,
+    'gst_rate' => 18,
+    'seller' => ['name' => env('SELLER_NAME', 'Techuslab Technologies'), 'gstin' => env('SELLER_GSTIN')],
+    'low_balance_threshold' => env('WALLET_LOW_BALANCE', 500),
+];
